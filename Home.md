@@ -21,3 +21,4 @@ _(click to get a larger version)_
 * Explore [COMODI at the project's website](http://purl.uni-rostock.de/comodi/comodi)
 * [Please help us improving the ontology](Please-Send-Comments)
 * There is a JAVA library to use COMODI in your tools: [jCOMODI](https://github.com/binfalse/jCOMODI)
+* COMODI is mirrored to BioPortal, see [COMODI on BioPortal.](http://bioportal.bioontology.org/ontologies/COMODI)
