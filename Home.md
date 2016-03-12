@@ -1,6 +1,8 @@
 # Welcome to COMODI
 
-COMODI is an ontology, because COmputational MOdels Differ.
+COMODI is an ontology, because COmputational MOdels Differ. Have a look at the following figure to have a quick-start on COMODI. A detailed description is available at the [COMODI web page.](http://purl.uni-rostock.de/comodi/comodi)
+
+![COMODI overview](http://purl.uni-rostock.de/comodi/latest/whole.svg)
 
 ## Definitions
 
